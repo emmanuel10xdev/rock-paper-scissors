@@ -3,11 +3,26 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Rock Paper Scissors</title>
     <link rel="stylesheet" href="style.css">
-    <script src="script.js"></script>
+    <script src="script.js" defer></script>
 </head>
 <body>
-    
+    <main class="container">
+        <h1>Rock Paper Scissors</h1>
+        <p>First player to reach 5 points wins!</p>
+
+        <div class="buttons">
+            <button class="choice" data-choice="rock">✊ Rock</button>
+            <button class="choice" data-choice="paper">✋ Paper</button>
+            <button class="choice" data-choice="scissors">✌️ Scissors</button>
+        </div>
+
+        <div id="results">
+            <p id="round-result">Choose your move to start playing!</p>
+            <p id="score">You: 0 | Computer: 0</p>
+            <p id="game-result"></p>
+        </div>
+    </main>
 </body>
 </html>
