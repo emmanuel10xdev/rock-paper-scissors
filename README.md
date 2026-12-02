@@ -1,37 +1,43 @@
 # Rock Paper Scissors
 
 ## Description
-A simple Rock Paper Scissors game played against the computer through the console. The player selects rock, paper, or scissors, and the computer randomly chooses its own move. The game compares both choices to determine the winner of each round and keeps track of the scores.
+A simple Rock Paper Scissors game played against the computer through an interactive graphical user interface (GUI). Players select rock, paper, or scissors by clicking buttons, while the computer randomly generates its own choice. The game compares both choices to determine the winner of each round and keeps track of the scores.
 
-This project focuses on practicing JavaScript fundamentals, including functions, conditionals, user input, random number generation, loops, and game logic. A graphical user interface (GUI) will be added in a later version.
+The first player to reach 5 points wins the game.
+
+This project focuses on practicing JavaScript fundamentals, DOM manipulation, event listeners, functions, conditionals, random number generation, and game logic.
 
 ## How to Play
-1. Run the game.
-2. Enter your choice: rock, paper, or scissors.
+1. Open the game in your browser.
+2. Click one of the three buttons: Rock, Paper, or Scissors.
 3. The computer randomly selects its own choice.
-4. The game announces the round winner or a tie.
-5. Scores are updated accordingly.
-6. The game continues until the player decides to stop or the specified number of rounds is completed.
+4. The game displays the result of the round.
+5. The scores update automatically after each round.
+6. The first player to reach 5 points wins the game.
 
 ## Rules
 - Rock beats scissors.
 - Scissors beats paper.
 - Paper beats rock.
 - If both players choose the same option, the round is a tie.
+- The first player to score 5 points wins.
 
 ## Features
-- Console-based gameplay.
+- Interactive graphical user interface.
+- Button-based player selections.
 - Random computer choices.
-- Round-by-round winner determination.
-- Score tracking for the player and computer.
-- Input validation for invalid choices.
-
-## Future Improvements
-- Add a graphical user interface (GUI).
-- Improve the visual design and user experience.
-- Add restart functionality and more interactive features.
+- Automatic round winner determination.
+- Live score tracking.
+- Automatic game winner announcement.
+- Buttons are disabled when the game ends.
 
 ## Technologies Used
-- HTML (if used for the project structure)
+- HTML5
+- CSS3
 - JavaScript
 - Git and GitHub
+
+## Future Improvements
+- Add a restart button.
+- Improve the visual design and user experience.
+- Add animations and interactive effects.
